@@ -8,23 +8,19 @@ This wiki provides detailed documentation for both developers and users.
 
 ### 🚀 Getting Started
 * [Installation & Setup](Installation-and-Setup)
-* [Initial Configuration](Initial-Configuration)
-* [Usage Guide](Usage-Guide)
+* [Initial Configuration](Installation-and-Setup#integration-setup)
+* [Usage Guide](Frontend-Documentation)
 
 ### ⚙️ Technical Documentation
 * [Backend Architecture](Backend-Documentation)
 * [Frontend Components](Frontend-Documentation)
-* [Websocket API](Websocket-API)
+* [Websocket API](Backend-Documentation#websocket-api)
 
 ### 💡 Tips & Tutorials
-* [Entity Selection Best Practices](Entity-Selection)
-* [Managing Configurations Safely](Security-and-Safety)
-* [Writing Automations with AI](Tutorial-Automations)
+* [Security & Permissions](Backend-Documentation#security--permissions)
 
 ### ❓ Support
-* [FAQ](FAQ)
-* [Troubleshooting](Troubleshooting)
-* [Contributing](Contributing)
+* [FAQ & Troubleshooting](FAQ-and-Troubleshooting)
 
 ---
 

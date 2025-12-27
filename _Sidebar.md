@@ -1,15 +1,14 @@
 ### 🚀 Getting Started
 * [[Installation & Setup|Installation-and-Setup]]
-* [[Initial Configuration|Initial-Configuration]]
+* [[Initial Configuration|Installation-and-Setup]]
 
 ### ⚙️ Documentation
 * [[Backend Architecture|Backend-Documentation]]
 * [[Frontend Components|Frontend-Documentation]]
-* [[Websocket API|Websocket-API]]
+* [[Websocket API|Backend-Documentation]]
 
 ### ❓ Support
-* [[FAQ|FAQ]]
-* [[Troubleshooting|Troubleshooting]]
+* [[FAQ & Troubleshooting|FAQ-and-Troubleshooting]]
 
 ---
 [Home](Home)
