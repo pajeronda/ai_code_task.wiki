@@ -1,6 +1,6 @@
 ### 🚀 Getting Started
 * [[Installation & Setup|Installation-and-Setup]]
-* [[Initial Configuration|Installation-and-Setup]]
+
 
 ### ⚙️ Documentation
 * [[Backend Architecture|Backend-Documentation]]
@@ -11,4 +11,4 @@
 * [[FAQ & Troubleshooting|FAQ-and-Troubleshooting]]
 
 ---
-[Home](Home)
+### 🏠 [Home](Home)
