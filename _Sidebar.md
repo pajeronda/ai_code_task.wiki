@@ -5,7 +5,6 @@
 ### ⚙️ Documentation
 * [[Backend Architecture|Backend-Documentation]]
 * [[Frontend Components|Frontend-Documentation]]
-* [[Websocket API|Backend-Documentation]]
 
 ### ❓ Support
 * [[FAQ & Troubleshooting|FAQ-and-Troubleshooting]]
