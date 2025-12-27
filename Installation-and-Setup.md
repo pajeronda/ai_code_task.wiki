@@ -27,16 +27,16 @@ Getting AI Code Task up and running involves two main steps: installing the cust
 1. Go to **Settings** > **Devices & Services**.
 2. Click **Add Integration**.
 3. Search for **AI Code Task** and follow the on-screen instructions.
-4. (Optional) Configure your preferred AI providers (OpenAI, Gemini, etc.) in their respective integrations first.
+4. **Configuration Options:**
+   - **Default Provider:** Select the `ai_task` entity you want to use (e.g., `xAI Conversation`).
+   - **Assistant Name:** (Optional) Give your assistant a custom name.
+   - **Advanced Mode:** Enable this to configure the System Prompt and Context Limits.
 
 ### Adding the Lovelace Card
 1. Open your dashboard and enter **Edit Mode**.
 2. Click **Add Card**.
 3. Search for **AI Code Task**.
-4. In the card configuration:
-   - **Agent:** Select the AI agent you want to use by default.
-   - **Initial Path:** (Optional) The folder the file explorer should start in.
-5. Save the card.
+4. Save the card.
 
 > [!TIP]
 > This card works best in **Panel Mode** (single card view). This gives you the full width for the dual-pane layout, making it much easier to edit code and chat simultaneously.
@@ -45,9 +45,7 @@ Getting AI Code Task up and running involves two main steps: installing the cust
 
 ## 🔑 AI Provider Setup
 
-AI Code Task uses Home Assistant's AI TASK platform. To use a specific model, make sure you have the corresponding integration configured:
+AI Code Task uses Home Assistant's **AI Task** platform. To use a specific model, you must have an integration that provides an `ai_task` entity.
 
-- **OpenAI:** Requires the [OpenAI Conversation](https://www.home-assistant.io/integrations/openai_conversation/) integration.
-- **Google Gemini:** Requires the [Google Generative AI](https://www.home-assistant.io/integrations/google_generative_ai_conversation/) integration.
-- **Anthropic:** Requires the [Anthropic](https://www.home-assistant.io/integrations/anthropic/) integration.
-- **Ollama:** Requires the [Ollama](https://www.home-assistant.io/integrations/ollama/) integration for local LLMs.
+- **xAI Conversation (Recommended):** Requires the [xAI Conversation](https://github.com/pajeronda/xai_conversation) integration, which exposes robust coding capabilities.
+- **Other Providers:** Any integration that acts as an `ai_task` provider can be used. (Note: Standard "Conversation" agents like OpenAI must be wrapped or supported by an adapter to appear here).

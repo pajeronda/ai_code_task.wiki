@@ -31,4 +31,4 @@ Unlike generic chat interfaces, AI Code Task is deeply integrated into Home Assi
 *   **Real Entity Context:** Pass the actual state and attributes of your devices to the AI.
 *   **Direct File Access:** Navigate, read, and write to your `/config` directory without leaving the UI.
 *   **Dual-Pane Workflow:** Chat with the assistant on the left while editing code or browsing files on the right.
-*   **Model Agnostic:** Works with OpenAI, Google Gemini, Anthropic, or local LLMs via Home Assistant's AI TASK platform.
+*   **Model Agnostic:** Works with any provider supporting Home Assistant's **AI Task** platform (e.g., **xAI Conversation**).

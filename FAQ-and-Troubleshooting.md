@@ -26,8 +26,8 @@ Yes! The card is responsive and will switch to a vertical layout on smaller scre
 - Ensure you have restarted Home Assistant after installation.
 
 ### I can't see any AI providers in the list
-- Verify that you have at least one conversation integration configured (e.g., OpenAI, Gemini).
-- Check if the AI provider integration is working correctly by testing it in the "Assist" satellite in the HA header.
+- Verify that you have at least one integration configured that supports the **AI Task** platform (e.g., [xAI Conversation](https://github.com/pajeronda/xai_conversation)).
+- Standard "Conversation" agents (like the default OpenAI config) might not appear unless they are exposed as an `ai_task` entity.
 
 ### "Permission Denied" when saving files
 - This usually happens if the Home Assistant process doesn't have write permissions to a specific file or folder.
